@@ -10,7 +10,7 @@ import 'dart:convert';
 import 'dart:io';
 
 const freeBase = 'https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output';
-const fastBase = 'https://raw.githubusercontent.com/rtwo2/FastNodes/main/sub';
+const fastBase = 'https://raw.githubusercontent.com/rtwo2/FastNodes/outputs/sub';
 const litportAll = 'https://raw.githubusercontent.com/litportnet/free-proxy-list/live/proxies/all.json';
 
 // 22 Stati membri della Lega Araba (riconoscimento dei nomi, non prova di presenza server).
