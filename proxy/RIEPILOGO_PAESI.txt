@@ -1,150 +1,150 @@
 HIDDIFY ITA MOD - PROXY LIST (UNICO JSON)
-Generato: 2026-12-22T14:24:11.279498
+Generato: 2026-12-22T23:21:16.340140
 Au1rxx: https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/singbox.json
 FastNodes: https://raw.githubusercontent.com/rtwo2/FastNodes/outputs/sub/verified.txt + everything.txt + countries/XX.txt per Paesi arabi
 Litport: https://raw.githubusercontent.com/litportnet/free-proxy-list/live/proxies/all.json
-Litport nel nuovo JSON: 1127 nuovi/ripristinati; scartati 1041; modalita LIVE
+Litport nel nuovo JSON: 1598 nuovi/ripristinati; scartati 1398; modalita LIVE
 Proxy manuali in proxy/Hiddify_IR.json aggiunti: 5
-Nodi nel file Proxy_List.json: 8371
+Nodi nel file Proxy_List.json: 8779
 Nazioni etichettate: 105
-Duplicati scartati: 1091
-URI non convertibili o protocollo non supportato: 2928
+Duplicati scartati: 1144
+URI non convertibili o protocollo non supportato: 3571
 ATTENZIONE: paese solo dedotto da feed/etichette, nessuna verifica IP reale.
 ATTENZIONE: nessuna garanzia di funzionamento o affidabilita dei proxy.
 Litport HTTP: importati solo quelli indicati HTTPS CONNECT; non prova la navigazione reale.
 WireGuard endpoints del feed Au1rxx NON importati, per compatibilita MOD v0.1.
 MODALITA: CAMPIONATA
 
-??  Sconosciuti                115
+??  Sconosciuti                124
 AD  Andorra                     1
-AE  Emirati Arabi Uniti         148
-AF  Afghanistan                 5
-AL  Albania                     56
-AM  Armenia                     52
-AR  Argentina                   68
-AT  Austria                     62
-AU  Australia                   85
-AZ  Azerbaigian                 49
-BA  Bosnia                      38
-BD  Bangladesh                  83
-BE  Belgio                      107
-BG  Bulgaria                    67
-BH  Bahrein                     46
-BO  Bolivia                     9
-BR  Brasile                     98
+AE  Emirati Arabi Uniti         144
+AF  Afghanistan                 4
+AL  Albania                     60
+AM  Armenia                     54
+AR  Argentina                   67
+AT  Austria                     65
+AU  Australia                   80
+AZ  Azerbaigian                 52
+BA  Bosnia                      37
+BD  Bangladesh                  107
+BE  Belgio                      109
+BG  Bulgaria                    68
+BH  Bahrein                     45
+BO  Bolivia                     8
+BR  Brasile                     130
 BY  Bielorussia                 51
-CA  Canada                      146
-CH  Svizzera                    89
-CL  Cile                        59
+CA  Canada                      153
+CH  Svizzera                    92
+CL  Cile                        57
 CN  Cina                        57
-CO  Colombia                    90
-CR  Costa Rica                  6
-CY  Cipro                       52
-CZ  Repubblica Ceca             59
-DE  Germania                    256
+CO  Colombia                    104
+CR  Costa Rica                  8
+CY  Cipro                       54
+CZ  Repubblica Ceca             58
+DE  Germania                    261
 DK  Danimarca                   54
-DO  Repubblica Dominicana       12
+DO  Repubblica Dominicana       22
 DZ  Algeria                     3
-EC  Ecuador                     17
-EE  Estonia                     60
-EG  Egitto                      17
-ES  Spagna                      74
-FI  Finlandia                   61
-FR  Francia                     144
-GB  Regno Unito                 204
-GE  Georgia                     50
-GH  Ghana                       4
-GR  Grecia                      55
-HK  Hong Kong                   111
-HR  Croazia                     42
-HU  Ungheria                    58
-ID  Indonesia                   164
+EC  Ecuador                     27
+EE  Estonia                     58
+EG  Egitto                      23
+ES  Spagna                      66
+FI  Finlandia                   62
+FR  Francia                     149
+GB  Regno Unito                 198
+GE  Georgia                     46
+GH  Ghana                       3
+GR  Grecia                      56
+HK  Hong Kong                   113
+HR  Croazia                     41
+HU  Ungheria                    60
+ID  Indonesia                   242
 IE  Irlanda                     57
-IL  Israele                     58
-IN  India                       99
-IQ  Iraq                        73
-IR  Iran                        70
+IL  Israele                     63
+IN  India                       131
+IQ  Iraq                        71
+IR  Iran                        64
 IS  Islanda                     29
-IT  Italia                      89
+IT  Italia                      87
 JO  Giordania                   32
-JP  Giappone                    196
-KE  Kenya                       63
-KG  Kirghizistan                23
+JP  Giappone                    200
+KE  Kenya                       64
+KG  Kirghizistan                21
 KM  Comore                      5
-KR  Corea del Sud               103
-KZ  Kazakistan                  53
+KR  Corea del Sud               105
+KZ  Kazakistan                  52
 LK  Sri Lanka                   7
-LT  Lituania                    54
+LT  Lituania                    56
 LU  Lussemburgo                 56
-LV  Lettonia                    58
-LY  Libia                       8
+LV  Lettonia                    62
+LY  Libia                       12
 MA  Marocco                     8
 MD  Moldavia                    57
 ME  Montenegro                  1
 MK  Macedonia del Nord          15
-MM  Myanmar                     7
-MN  Mongolia                    7
-MX  Messico                     82
-MY  Malaysia                    55
+MM  Myanmar                     9
+MN  Mongolia                    8
+MX  Messico                     123
+MY  Malaysia                    57
 NG  Nigeria                     29
-NL  Paesi Bassi                 215
+NL  Paesi Bassi                 238
 NO  Norvegia                    60
 NP  Nepal                       30
-NZ  Nuova Zelanda               38
+NZ  Nuova Zelanda               41
 OM  Oman                        22
 PA  Panama                      10
-PE  Peru                        20
-PH  Filippine                   72
-PK  Pakistan                    63
-PL  Polonia                     73
-PS  Palestina                   13
-PT  Portogallo                  37
-PY  Paraguay                    10
+PE  Peru                        23
+PH  Filippine                   92
+PK  Pakistan                    72
+PL  Polonia                     75
+PS  Palestina                   18
+PT  Portogallo                  38
+PY  Paraguay                    16
 QA  Qatar                       14
-RO  Romania                     57
-RS  Serbia                      48
-RU  Russia                      100
-SA  Arabia Saudita              73
-SE  Svezia                      67
-SG  Singapore                   255
+RO  Romania                     58
+RS  Serbia                      49
+RU  Russia                      96
+SA  Arabia Saudita              74
+SE  Svezia                      70
+SG  Singapore                   250
 SI  Slovenia                    50
 SK  Slovacchia                  44
-SY  Siria                       28
-TH  Thailandia                  86
-TR  Turchia                     76
-TW  Taiwan                      60
-UA  Ucraina                     136
-US  Stati Uniti                 1937
-UY  Uruguay                     3
-UZ  Uzbekistan                  15
-VE  Venezuela                   29
-VN  Vietnam                     84
-YE  Yemen                       5
-ZA  Sudafrica                   63
+SY  Siria                       29
+TH  Thailandia                  109
+TR  Turchia                     92
+TW  Taiwan                      58
+UA  Ucraina                     143
+US  Stati Uniti                 1924
+UY  Uruguay                     2
+UZ  Uzbekistan                  18
+VE  Venezuela                   37
+VN  Vietnam                     101
+YE  Yemen                       8
+ZA  Sudafrica                   64
 
 === TUTTI I 22 PAESI ARABI (numero nodi nel JSON finale) ===
-AE Emirati Arabi Uniti         148 nodi | FastNodes dedicato: 123 righe lette, 50 nodi nuovi
-BH Bahrein                      46 nodi | FastNodes dedicato: 46 righe lette, 1 nodi nuovi
+AE Emirati Arabi Uniti         144 nodi | FastNodes dedicato: 123 righe lette, 50 nodi nuovi
+BH Bahrein                      45 nodi | FastNodes dedicato: 45 righe lette, 1 nodi nuovi
 DZ Algeria                       3 nodi | FastNodes dedicato: 3 righe lette, 0 nodi nuovi
 DJ Gibuti                        0 nodi | FastNodes dedicato: Non disponibile nella fonte
-EG Egitto                       17 nodi | FastNodes dedicato: 85 righe lette, 1 nodi nuovi
-IQ Iraq                         73 nodi | FastNodes dedicato: 105 righe lette, 17 nodi nuovi
-JO Giordania                    32 nodi | FastNodes dedicato: 43 righe lette, 1 nodi nuovi
+EG Egitto                       23 nodi | FastNodes dedicato: 88 righe lette, 1 nodi nuovi
+IQ Iraq                         71 nodi | FastNodes dedicato: 108 righe lette, 17 nodi nuovi
+JO Giordania                    32 nodi | FastNodes dedicato: 41 righe lette, 1 nodi nuovi
 KM Comore                        5 nodi | FastNodes dedicato: 5 righe lette, 0 nodi nuovi
 KW Kuwait                        0 nodi | FastNodes dedicato: Non disponibile nella fonte
-LB Libano                        0 nodi | FastNodes dedicato: 8 righe lette, 0 nodi nuovi
-LY Libia                         8 nodi | FastNodes dedicato: 74 righe lette, 0 nodi nuovi
+LB Libano                        0 nodi | FastNodes dedicato: 7 righe lette, 0 nodi nuovi
+LY Libia                         12 nodi | FastNodes dedicato: 86 righe lette, 0 nodi nuovi
 MA Marocco                       8 nodi | FastNodes dedicato: 9 righe lette, 0 nodi nuovi
 MR Mauritania                    0 nodi | FastNodes dedicato: Non disponibile nella fonte
 OM Oman                         22 nodi | FastNodes dedicato: 30 righe lette, 0 nodi nuovi
-PS Palestina                    13 nodi | FastNodes dedicato: 35 righe lette, 3 nodi nuovi
+PS Palestina                    18 nodi | FastNodes dedicato: 39 righe lette, 3 nodi nuovi
 QA Qatar                        14 nodi | FastNodes dedicato: 15 righe lette, 0 nodi nuovi
-SA Arabia Saudita               73 nodi | FastNodes dedicato: 85 righe lette, 23 nodi nuovi
+SA Arabia Saudita               74 nodi | FastNodes dedicato: 84 righe lette, 23 nodi nuovi
 SD Sudan                         0 nodi | FastNodes dedicato: Non disponibile nella fonte
 SO Somalia                       0 nodi | FastNodes dedicato: 3 righe lette, 0 nodi nuovi
-SY Siria                        28 nodi | FastNodes dedicato: 69 righe lette, 0 nodi nuovi
+SY Siria                        29 nodi | FastNodes dedicato: 72 righe lette, 0 nodi nuovi
 TN Tunisia                       0 nodi | FastNodes dedicato: Non disponibile nella fonte
-YE Yemen                         5 nodi | FastNodes dedicato: 7 righe lette, 0 nodi nuovi
+YE Yemen                         8 nodi | FastNodes dedicato: 9 righe lette, 0 nodi nuovi
 
 IL NUMERO DI NODI NON EQUIVALE A NODI FUNZIONANTI.
 Bandiere/etichette non certificano IP di uscita o navigazione HTTPS.
@@ -154,22 +154,22 @@ HTTP/SOCKS nuovi: verificati con TLS e richiesta HTTPS da GitHub Actions
 Questo NON prova il funzionamento dal telefono o in ogni nazione
 NodesRadar: verifica dichiarata dalla fonte; non verificata qui con client V2Ray
 GeoLite Data (campi Paese Monosans) di MaxMind: https://www.maxmind.com (CC BY-SA 4.0)
-MN: Letti 1832 candidati HTTP/SOCKS; aggiunti: 11
-PF: Letti 13218 candidati HTTP/SOCKS; aggiunti: 4
-PS: Letti 1373 candidati HTTP/SOCKS; aggiunti: 0
-HP: Letti 5845 candidati HTTP/SOCKS; aggiunti: 15
-SP_HTTP: Letti 0 candidati HTTP/SOCKS; aggiunti: vedi SP
-SP_SOCKS: Letti 0 candidati HTTP/SOCKS; aggiunti: vedi SP
+MN: Letti 2527 candidati HTTP/SOCKS; aggiunti: 30
+PF: Letti 14470 candidati HTTP/SOCKS; aggiunti: 5
+PS: Letti 2068 candidati HTTP/SOCKS; aggiunti: 3
+HP: Letti 8024 candidati HTTP/SOCKS; aggiunti: 28
+SP_HTTP: Letti 153 candidati HTTP/SOCKS; aggiunti: vedi SP
+SP_SOCKS: Letti 800 candidati HTTP/SOCKS; aggiunti: vedi SP
 NR: Letti 120 V2Ray (verifica fonte, non verificati localmente); aggiunti: 87
-Nodi totali finali: 8371
+Nodi totali finali: 8779
 
 === GEOIP - COMPLETAMENTO AUTOMATICO PAESI ===
 Banca dati: sapics/ip-location-db / server-country (PDDL v1.0)
 Verifica: localizzazione IP del SERVER, NON dell’IP di uscita VPN
 IPv4 disponibile: SI
 IPv6 disponibile: SI
-Proxy prima ZZ riclassificati: 17
-Proxy ancora non classificati: 115
-Nazioni assegnate mediante GeoIP: CO=5, DE=1, IL=2, MX=1, NL=4, PH=1, PT=1, US=2
-Motivi non classificati: hostname=6, ip=109
+Proxy prima ZZ riclassificati: 18
+Proxy ancora non classificati: 124
+Nazioni assegnate mediante GeoIP: AL=1, CO=5, DE=1, IL=2, MX=1, NL=4, PH=1, PT=1, US=2
+Motivi non classificati: hostname=6, ip=118
 Nota: per hostname o dati ambigui non viene inventato alcun Paese.
